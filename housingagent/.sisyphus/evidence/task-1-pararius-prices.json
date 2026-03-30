@@ -1,0 +1,34 @@
+{
+  "scraper": "Pararius",
+  "timestamp": "2026-03-27T15:00:00Z",
+  "sample_prices": [
+    {
+      "title": "Room Korreweg",
+      "price": 500.0
+    },
+    {
+      "title": "Flat Radiumstraat",
+      "price": 525.0
+    },
+    {
+      "title": "Flat Kwinkenplein",
+      "price": 614.0
+    },
+    {
+      "title": "House Ludemaborg 39",
+      "price": 700.0
+    },
+    {
+      "title": "Flat Kortenaerstraat 4 b",
+      "price": 1.138
+    }
+  ],
+  "validation": {
+    "all_have_prices": true,
+    "all_positive": true,
+    "all_in_range": false,
+    "min_price": 1.051,
+    "max_price": 993.0,
+    "has_zero": false
+  }
+}

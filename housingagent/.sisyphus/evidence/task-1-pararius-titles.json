@@ -1,0 +1,16 @@
+{
+  "scraper": "Pararius",
+  "timestamp": "2026-03-27T15:00:00Z",
+  "sample_titles": [
+    "Room Korreweg",
+    "Flat Radiumstraat",
+    "Flat Kwinkenplein",
+    "House Ludemaborg 39",
+    "Flat Kortenaerstraat 4 b"
+  ],
+  "validation": {
+    "all_have_titles": true,
+    "no_pagination_text": true,
+    "total_listings": 89
+  }
+}

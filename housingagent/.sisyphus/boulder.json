@@ -1,0 +1,22 @@
+{
+  "active_plan": "/Users/bas/housingagent/.sisyphus/plans/housing-agent-updates.md",
+  "started_at": "2026-03-27T14:33:02.420Z",
+  "session_ids": [
+    "ses_2d07395edffeS2rYH9lFyh1NZ7",
+    "ses_2d0415720ffel71pzMQKBR9JcS",
+    "ses_2d007765cffeynvRaVxUkpaVee",
+    "ses_2cfc377c1ffeYIORIUTpkX9Yb6",
+    "ses_2cfa6387effe6hybNjUr96znqq",
+    "ses_2cfa4b2b0ffe24pTTpW411pK8u",
+    "ses_2cf88852effeezMFGPNGENQDHr",
+    "ses_2cf6cc9c2ffeZQZALxMUi57ud2",
+    "ses_2cf5110a2ffelLPth9r7C8HRBF",
+    "ses_2cf4f499fffeUjN70JShhuNcK9",
+    "ses_2cbd65b34ffeKx06LIhVVIhINh",
+    "ses_2cbd4f6d7ffeu84en8Fo1CGFhC",
+    "ses_2cbd3d8b4ffe5LuqWBvQQHg7wE"
+  ],
+  "plan_name": "housing-agent-updates",
+  "agent": "atlas",
+  "task_sessions": {}
+}
